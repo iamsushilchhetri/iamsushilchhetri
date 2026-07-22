@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**iamsushilchhetri/iamsushilchhetri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋 I'm Sushil Chhetri
 
-Here are some ideas to get you started:
+Computer Science graduate from Tribhuvan University, Nepal 🇳🇵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about Machine Learning, Deep Learning, and building AI-powered applications. Currently expanding my skills in deep learning and deploying machine learning models.
+
+## 🚀 Current Focus
+- 🤖 Machine Learning & Deep Learning
+- 🧠 Computer Vision
+- 🌐 AI Development
+- 📚 Preparing for Master's studies
+
+## 🛠️ Tech Stack
+
+**Languages**
+- Python
+- C++
+
+**Machine Learning**
+- NumPy
+- Pandas
+- Scikit-learn
+- TensorFlow
+- PyTorch
+- OpenCV
+
+## 📌 Featured Projects
+
+- 🩺 Diabetes Prediction System
+- 🍽️ Restaurant Management System (Salesforce)
+- 🤖 Machine Learning Projects
+
+## 📫 Connect with me
+
+- LinkedIn: https://www.linkedin.com/in/sushil-chhetri-ba3041230/
+- Email: iamsushilchhetri.7917@gmail.com
+
+---
+*"Learning by building."*
